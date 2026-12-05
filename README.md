@@ -179,7 +179,7 @@ Completed.
 
 **Catholic University of Eastern Africa (CUEA)**
 
-2015 — 2018/2019
+2015 — 2018
 
 Undergraduate studies up to third year; studies deferred.
 
