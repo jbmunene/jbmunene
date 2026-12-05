@@ -164,18 +164,32 @@ A locally hosted HTTP laboratory exploring web communication and application sec
 
 ---
 
+
 ## Education & Professional Development
 
-**Diploma in Cybersecurity**
+### Diploma in Cybersecurity
 
-Institute of Software Technologies (IST)
+**Institute of Software Technologies (IST)**
 
 September 2023 — October 2024
 
-### Additional Training
+Completed.
 
-- Cybersecurity and Ethical Hacking
-- Cisco information training at KSMS
+### Bachelor of Science in Computer Science
+
+**Catholic University of Eastern Africa (CUEA)**
+
+2015 — 2018/2019
+
+Undergraduate studies up to third year; studies deferred.
+
+### Additional Professional Training
+
+- **Cisco CCNA Recruitment Training**
+  - Kenya School of Monetary Studies (KSMS)
+  - Two-week training programme completed.
+
+- **Cybersecurity and Ethical Hacking Training**
 
 ---
 
